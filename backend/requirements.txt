@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+whisper
+ffmpeg-python
+gTTS
+deep-translator
